@@ -47,13 +47,15 @@ const ICONS={
   check:'<path d="M9 4h6l1 2h3v15H5V6h3z"/><path d="m9 13 2 2 4-4"/>',
   grid:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18M9 10v11M15 10v11M8 2v4M16 2v4"/>',
   due:'<path d="M4 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4z"/><path d="M20 5h-5a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h5z"/>',
-  exam:'<path d="M6 2h9l4 4v16H6z"/><path d="M15 2v4h4M9 11h7M9 15h7M9 19h4"/>'
+  exam:'<path d="M6 2h9l4 4v16H6z"/><path d="M15 2v4h4M9 11h7M9 15h7M9 19h4"/>',
+  build:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.500h7"/>'
 };
 const PROGRAMS=[
   {name:'متابعة التحضير',desc:'نسب تسجيل التحضير لدى المدربين وغياب المتدربين.',icon:'check',file:'programs/attendance.html'},
   {name:'جداول الكلية',desc:'جداول المتدربين والمدربين والقاعات والمواد المتبقية.',icon:'grid',file:'programs/schedules.html'},
   {name:'منظّم جداول الاختبارات النهائية',desc:'جدول الاختبارات وتوزيع القاعات والمراقبين والكشوف والمحاضر.',icon:'exam',file:'programs/exams.html'},
-  {name:'المقررات المستحقة',desc:'المقررات المستحقة للفصل القادم والطاقة الاستيعابية.',icon:'due',file:'programs/courses-due.html'}
+  {name:'المقررات المستحقة',desc:'المقررات المستحقة للفصل القادم والطاقة الاستيعابية.',icon:'due',file:'programs/courses-due.html'},
+  {name:'بناء الجداول التدريبية',desc:'بناء جدول الفصل القادم يدويًا: الشعب والمدربون والقاعات والأوقات.',icon:'build',file:'programs/timetable.html'}
 ];
 document.getElementById('grid').innerHTML=PROGRAMS.map(p=>{
   const inner=`<span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[p.icon]}</svg></span><h2>${p.name}</h2><p>${p.desc}</p>`;
